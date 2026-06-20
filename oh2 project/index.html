@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow — Streamline Your Team's Workflow & Productivity</title>
+  <meta name="description" content="Manage tasks, track analytics, automate workloads, and collaborate seamlessly with TaskFlow. The ultimate SaaS workspace for high-performing teams.">
+  
+  <!-- SEO & Open Graph Metadata -->
+  <meta property="og:title" content="TaskFlow — Streamline Your Team's Workflow">
+  <meta property="og:description" content="Manage tasks, track analytics, and automate workloads with TaskFlow. Built for high-performing modern teams.">
+  <meta property="og:type" content="website">
+  
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Skip to Content Link for Keyboard Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container navbar-container">
+      <a href="#" class="brand-logo" aria-label="TaskFlow Homepage">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+          <path d="M9 16L14 21L23 10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#8b5cf6"/>
+              <stop offset="1" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">TaskFlow</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu-wrapper" role="navigation" aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#calculator" class="nav-link">ROI Calculator</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#blog" class="nav-link">What's New</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Utility Actions (Dark Mode Toggle & CTA) -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+          <!-- Moon Icon (Dark Mode inactive) -->
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <!-- Sun Icon (Dark Mode active) -->
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="#pricing" class="btn btn-primary btn-nav-cta">Get Started Free</a>
+
+        <!-- Hamburger Toggle Button for Mobile -->
+        <button class="hamburger-menu" id="hamburger-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu-drawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu Overlay -->
+  <div class="mobile-menu-drawer" id="mobile-menu-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <div class="mobile-drawer-header">
+      <span class="logo-text">TaskFlow</span>
+      <button class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <ul>
+        <li><a href="#features" class="mobile-drawer-link">Features</a></li>
+        <li><a href="#calculator" class="mobile-drawer-link">ROI Calculator</a></li>
+        <li><a href="#pricing" class="mobile-drawer-link">Pricing</a></li>
+        <li><a href="#blog" class="mobile-drawer-link">What's New</a></li>
+        <li><a href="#contact" class="mobile-drawer-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="#pricing" class="btn btn-primary btn-drawer-cta">Get Started Free</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <!-- Hero Copy Content -->
+        <div class="hero-content">
+          <div class="badge-container">
+            <span class="hero-badge">
+              <span class="pulse-dot"></span> New: TaskFlow Automations 2.0
+            </span>
+          </div>
+          <h1 class="hero-title">
+            The workspace where tasks flow <span class="text-gradient">seamlessly.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Consolidate your project management, real-time collaboration, and rich data analytics in one beautiful, lightning-fast dashboard. Built for high-growth teams.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+            <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+          </div>
+          <div class="hero-social-proof-text">
+            <span>Trusted by over 45,000+ scaling teams worldwide</span>
+          </div>
+        </div>
+
+        <!-- Interactive CSS Dashboard Mockup (Hero Illustration) -->
+        <div class="hero-illustration">
+          <div class="dashboard-mock">
+            <!-- Mock Header -->
+            <div class="mock-header">
+              <div class="mock-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="mock-search" aria-hidden="true">Search team tasks...</div>
+              <div class="mock-profile">
+                <div class="mock-avatar"></div>
+              </div>
+            </div>
+            <!-- Mock Body -->
+            <div class="mock-body">
+              <!-- Sidebar -->
+              <div class="mock-sidebar">
+                <div class="mock-side-item active">
+                  <span class="mock-icon">📊</span> Dashboard
+                </div>
+                <div class="mock-side-item">
+                  <span class="mock-icon">📋</span> Projects
+                </div>
+                <div class="mock-side-item">
+                  <span class="mock-icon">💬</span> Chat
+                </div>
+                <div class="mock-side-item">
+                  <span class="mock-icon">⚙️</span> Settings
+                </div>
+              </div>
+              <!-- Main Panel -->
+              <div class="mock-panel">
+                <div class="panel-header">
+                  <span class="panel-title">Workspace Progress</span>
+                  <span class="panel-badge-green">On Track</span>
+                </div>
+                <!-- Metrics -->
+                <div class="panel-metrics">
+                  <div class="metric-card">
+                    <span class="metric-label">Completed</span>
+                    <span class="metric-val">142</span>
+                  </div>
+                  <div class="metric-card">
+                    <span class="metric-label">Efficiency</span>
+                    <span class="metric-val text-gradient">+18%</span>
+                  </div>
+                </div>
+                <!-- Live Task List -->
+                <div class="panel-tasks">
+                  <div class="panel-task-item">
+                    <input type="checkbox" checked disabled aria-label="Mock checked task">
+                    <span class="task-name done">Redesign landing page mockup</span>
+                    <span class="status-pill status-done">Done</span>
+                  </div>
+                  <div class="panel-task-item">
+                    <input type="checkbox" disabled aria-label="Mock checked task">
+                    <span class="task-name">Integrate OAuth 2.0 logins</span>
+                    <span class="status-pill status-progress">In Progress</span>
+                  </div>
+                  <div class="panel-task-item">
+                    <input type="checkbox" disabled aria-label="Mock checked task">
+                    <span class="task-name">Set up JSONPlaceholder API fetch</span>
+                    <span class="status-pill status-review">Review</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Logo Farm Section -->
+    <section class="logos-section">
+      <div class="container">
+        <h2 class="section-micro-title text-center">INTEGRATES WITH YOUR FAVORITE TOOLS</h2>
+        <div class="logo-grid">
+          <div class="logo-item" aria-label="Slack Integration">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+              <path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523 2.528 2.528 0 0 1-2.522-2.523 2.528 2.528 0 0 1 2.522-2.52h2.52v2.52zm1.261 0a2.528 2.528 0 0 1 2.52-2.52h5.043a2.528 2.528 0 0 1 2.522 2.52v5.043a2.528 2.528 0 0 1-2.522 2.52H8.823a2.528 2.528 0 0 1-2.52-2.52v-5.043zm2.52-6.342a2.528 2.528 0 0 1-2.52-2.52 2.528 2.528 0 0 1 2.52-2.522 2.528 2.528 0 0 1 2.52 2.522v2.52h-2.52zm0 1.261a2.528 2.528 0 0 1 2.52 2.52v5.043a2.528 2.528 0 0 1-2.52 2.522H8.823a2.528 2.528 0 0 1-2.52-2.522v-5.043a2.528 2.528 0 0 1 2.52-2.52h5.043zm6.342-2.52a2.528 2.528 0 0 1 2.52-2.522 2.528 2.528 0 0 1 2.522 2.522 2.528 2.528 0 0 1-2.522 2.52h-2.52v-2.52zm-1.261 0a2.528 2.528 0 0 1-2.52 2.52H8.823a2.528 2.528 0 0 1-2.522-2.52V3.803A2.528 2.528 0 0 1 8.823 1.28h5.043a2.528 2.528 0 0 1 2.52 2.523v5.043zm-2.52 6.342a2.528 2.528 0 0 1 2.52 2.52 2.528 2.528 0 0 1-2.52 2.522 2.528 2.528 0 0 1-2.52-2.522v-2.52h2.52zm0-1.261a2.528 2.528 0 0 1-2.52-2.52v-5.043a2.528 2.528 0 0 1 2.52-2.522h5.043a2.528 2.528 0 0 1 2.52 2.522v5.043a2.528 2.528 0 0 1-2.52 2.52h-5.043z"/>
+            </svg>
+            <span class="logo-name">Slack</span>
+          </div>
+          <div class="logo-item" aria-label="GitHub Integration">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+            <span class="logo-name">GitHub</span>
+          </div>
+          <div class="logo-item" aria-label="Notion Integration">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+              <path d="M4.46 2h15.08c1.36 0 2.46 1.1 2.46 2.46v15.08c0 1.36-1.1 2.46-2.46 2.46H4.46A2.46 2.46 0 0 1 2 19.54V4.46C2 3.1 3.1 2 4.46 2zM15.4 6.78h-2.1v2.1h2.1V6.78zm-3.5 0H9.8v2.1h2.1V6.78zm3.5 3.5h-2.1v6.94h2.1v-6.94zm-3.5 0H9.8v6.94h2.1v-6.94z"/>
+            </svg>
+            <span class="logo-name">Notion</span>
+          </div>
+          <div class="logo-item" aria-label="Figma Integration">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+              <path d="M12 2C9.24 2 7 4.24 7 7c0 1.83.98 3.42 2.44 4.3C8.02 12.18 7 13.97 7 16c0 2.76 2.24 5 5 5s5-2.24 5-5c0-2.03-1.02-3.82-2.44-4.7C16.02 10.42 17 8.83 17 7c0-2.76-2.24-5-5-5zm-2.5 5c0-1.38 1.12-2.5 2.5-2.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5-2.5-1.12-2.5-2.5zm2.5 11.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+            <span class="logo-name">Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">POWERFUL CAPABILITIES</span>
+          <h2 class="section-title">Everything you need to ship faster</h2>
+          <p class="section-desc">TaskFlow bundles task delegation, timelines, messaging, automated rules, and deep reporting in one fast, visual package.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1: Real-time Collaboration -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Real-time Collaboration</h3>
+            <p class="feature-card-text">Co-author project briefs, mention teammates, and discuss blocks directly inside task descriptions without chat latency.</p>
+          </div>
+
+          <!-- Feature 2: Smart Automation -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Smart Automation</h3>
+            <p class="feature-card-text">Define triggers that reassign tasks, update status tags, notify channels, and update calendars automatically.</p>
+          </div>
+
+          <!-- Feature 3: Detailed Analytics -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Detailed Analytics</h3>
+            <p class="feature-card-text">Identify process bottlenecks, track velocity indices, and export customized performance reports with a click.</p>
+          </div>
+
+          <!-- Feature 4: Multi-platform Sync -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Multi-platform Sync</h3>
+            <p class="feature-card-text">Work offline or on the move. TaskFlow synchronizes your workspace data instantly across Desktop, Android, and iOS.</p>
+          </div>
+
+          <!-- Feature 5: Secure Workspace -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Secure Workspace</h3>
+            <p class="feature-card-text">Protect proprietary intellectual property. Rest easy with SOC2 Type II audits, SSO integration, and custom permissions.</p>
+          </div>
+
+          <!-- Feature 6: Custom Integrations -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Custom Integrations</h3>
+            <p class="feature-card-text">Connect existing tools in seconds. Sync with GitHub, Slack, Notion, and 2,000+ others via our official webhook integrations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROI Calculator Section (Advanced Feature) -->
+    <section class="calculator-section" id="calculator">
+      <div class="container">
+        <div class="calculator-box">
+          <div class="calc-copy">
+            <span class="section-subtitle">VALUE CALCULATOR</span>
+            <h2 class="section-title">Calculate your savings</h2>
+            <p class="section-desc">See exactly how much time and budget TaskFlow recovers for your engineering, design, and growth teams annually.</p>
+            
+            <div class="roi-stats-row">
+              <div class="roi-stat-item">
+                <span class="roi-stat-number text-gradient" id="roi-hours">0</span>
+                <span class="roi-stat-label">Hours Reclaimed / Year</span>
+              </div>
+              <div class="roi-stat-item">
+                <span class="roi-stat-number text-gradient" id="roi-savings">$0</span>
+                <span class="roi-stat-label">Estimated Budget Saved</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-widget">
+            <div class="calc-control-group">
+              <div class="slider-label-row">
+                <label for="slider-team-size">Team Members</label>
+                <span class="slider-value" id="val-team-size">10</span>
+              </div>
+              <input type="range" id="slider-team-size" min="1" max="150" value="10" class="roi-slider" aria-valuemin="1" aria-valuemax="150" aria-valuenow="10">
+            </div>
+
+            <div class="calc-control-group">
+              <div class="slider-label-row">
+                <label for="slider-hours-wasted">Weekly Wasted Hours/Member</label>
+                <span class="slider-value" id="val-hours-wasted">6 hrs</span>
+              </div>
+              <input type="range" id="slider-hours-wasted" min="1" max="25" value="6" class="roi-slider" aria-valuemin="1" aria-valuemax="25" aria-valuenow="6">
+            </div>
+            
+            <p class="calc-note">*Calculations are based on average tech salary rates of $50/hour and a 70% efficiency boost in project task coordination.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">SIMPLE PLANS</span>
+          <h2 class="section-title">Transparent pricing for scaling teams</h2>
+          <p class="section-desc">No hidden transaction fees, setup premiums, or lock-ins. Upgrade or downgrade whenever requirements shift.</p>
+          
+          <!-- Pricing Toggle Switcher -->
+          <div class="pricing-toggle-container">
+            <span class="toggle-label text-bold" id="label-monthly">Monthly billing</span>
+            <button class="pricing-toggle-btn" id="pricing-toggle-btn" role="switch" aria-checked="false" aria-label="Toggle annual billing discount">
+              <span class="pricing-toggle-slider"></span>
+            </button>
+            <span class="toggle-label" id="label-yearly">Yearly billing</span>
+            <span class="discount-badge">Save 20%</span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: Starter -->
+          <div class="pricing-card">
+            <div class="pricing-card-header">
+              <h3 class="tier-name">Starter</h3>
+              <p class="tier-desc">Great for side-hustles, solo developers, and early proof-of-concept testing.</p>
+              <div class="price-container">
+                <span class="currency">$</span>
+                <span class="price-val" id="price-starter">0</span>
+                <span class="billing-cycle">/month</span>
+              </div>
+            </div>
+            <div class="pricing-card-body">
+              <a href="#contact" class="btn btn-secondary btn-full">Get Started Free</a>
+              <ul class="pricing-features-list">
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Up to 3 workspace members
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Basic Kanban Boards
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  100MB File storage limits
+                </li>
+                <li class="disabled">
+                  <svg class="cross-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                  Custom Rule Automations
+                </li>
+                <li class="disabled">
+                  <svg class="cross-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                  Analytics & SLA Reports
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Tier 2: Professional (HIGHLIGHTED) -->
+          <div class="pricing-card professional featured">
+            <span class="popular-badge">Most Popular</span>
+            <div class="pricing-card-header">
+              <h3 class="tier-name">Professional</h3>
+              <p class="tier-desc">Ideal for expanding start-ups, collaborative squads, and design agencies.</p>
+              <div class="price-container">
+                <span class="currency">$</span>
+                <span class="price-val" id="price-professional">19</span>
+                <span class="billing-cycle">/month</span>
+              </div>
+            </div>
+            <div class="pricing-card-body">
+              <a href="#contact" class="btn btn-primary btn-full shadow-glow">Start 14-Day Free Trial</a>
+              <ul class="pricing-features-list">
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <strong>Unlimited</strong> workspace members
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Gantt Charts & Priority Matrices
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  10GB File storage limits
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  150 Custom Rule Automations/mo
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Advanced Performance Reports
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Tier 3: Enterprise -->
+          <div class="pricing-card">
+            <div class="pricing-card-header">
+              <h3 class="tier-name">Enterprise</h3>
+              <p class="tier-desc">Constructed for high-scale organizations seeking top-tier security standards.</p>
+              <div class="price-container">
+                <span class="currency">$</span>
+                <span class="price-val" id="price-enterprise">49</span>
+                <span class="billing-cycle">/month</span>
+              </div>
+            </div>
+            <div class="pricing-card-body">
+              <a href="#contact" class="btn btn-secondary btn-full">Contact Enterprise Sales</a>
+              <ul class="pricing-features-list">
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <strong>Unlimited everything</strong>
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  SOC2 Compliance & SSO Login
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Unlimited File storage limit
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  Unlimited custom automations
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  24/7 Dedicated Support Agent
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog/What's New Section (Async Fetch API Challenge) -->
+    <section class="blog-section" id="blog">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">WHAT'S NEW</span>
+          <h2 class="section-title">Latest Updates & Resources</h2>
+          <p class="section-desc">Stay informed with the latest updates fetched in real time from our public api repository.</p>
+        </div>
+
+        <!-- Dynamic Blog Container -->
+        <div class="blog-grid" id="blog-grid" aria-live="polite">
+          <!-- Skeleton Loading States (rendered by default, replaced by JS) -->
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-body-1"></div>
+            <div class="skeleton-line skeleton-body-2"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-body-1"></div>
+            <div class="skeleton-line skeleton-body-2"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-body-1"></div>
+            <div class="skeleton-line skeleton-body-2"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-body-1"></div>
+            <div class="skeleton-line skeleton-body-2"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-body-1"></div>
+            <div class="skeleton-line skeleton-body-2"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-body-1"></div>
+            <div class="skeleton-line skeleton-body-2"></div>
+          </div>
+        </div>
+
+        <!-- Failure State (Hidden by default) -->
+        <div class="blog-error-state hidden" id="blog-error-state" role="alert">
+          <div class="error-content">
+            <svg class="error-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <h3>Unable to retrieve news posts</h3>
+            <p>We are having trouble fetching the latest update feeds. Please verify your connection status and try again.</p>
+            <button class="btn btn-secondary" id="blog-retry-btn">Retry Load</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & FAQ Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-container">
+        <!-- FAQs -->
+        <div class="contact-info">
+          <span class="section-subtitle">GET IN TOUCH</span>
+          <h2 class="section-title">Have questions? We're here to help.</h2>
+          <p class="section-desc text-left">Our product teams are standing by to help design pipelines, build templates, or set up enterprise authentication logs.</p>
+          
+          <div class="faq-accordion">
+            <details class="faq-item" open>
+              <summary class="faq-question">Can I cancel my plan at any time?</summary>
+              <p class="faq-answer">Yes. You can cancel, upgrade, or downgrade your plan directly from your billing console. Changes will take effect in your next billing cycle.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Does TaskFlow support single sign-on (SSO)?</summary>
+              <p class="faq-answer">Absolutely. We support SAML, OIDC, and custom Okta integrations on the Enterprise tier. Reach out to discuss technical scoping.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-question">Are there storage limitations?</summary>
+              <p class="faq-answer">Our Starter tier has a 100MB capacity. Professional comes with 10GB, and Enterprise grants unlimited workspace database space.</p>
+            </details>
+          </div>
+        </div>
+
+        <!-- Contact Form Wrapper -->
+        <div class="contact-form-card">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="contact-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="contact-name" name="name" placeholder="John Doe" autocomplete="name" required aria-required="true" aria-describedby="name-error">
+              <span class="error-msg hidden" id="name-error" role="alert">Full name is required.</span>
+            </div>
+            
+            <div class="form-row">
+              <label for="contact-email">Email Address <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="contact-email" name="email" placeholder="john@example.com" autocomplete="email" required aria-required="true" aria-describedby="email-error">
+              <span class="error-msg hidden" id="email-error" role="alert">Please enter a valid email address.</span>
+            </div>
+            
+            <div class="form-row">
+              <label for="contact-message">Message <span class="required" aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="How can we help your team?" required aria-required="true" aria-describedby="message-error"></textarea>
+              <span class="error-msg hidden" id="message-error" role="alert">Message content cannot be blank.</span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+              <span class="btn-text">Send Message</span>
+              <span class="spinner hidden" aria-hidden="true"></span>
+            </button>
+          </form>
+          
+          <!-- Mock Success Screen (Hidden by default) -->
+          <div class="contact-success-state hidden" id="contact-success-state" role="alert">
+            <svg class="success-icon" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for reaching out. A product advisor will respond to your inquiry within the next 24 business hours.</p>
+            <button class="btn btn-secondary" id="contact-reset-btn">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo" aria-label="TaskFlow Homepage">
+          <svg class="logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="url(#footer-logo-grad)"/>
+            <path d="M9 16L14 21L23 10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="footer-logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6"/>
+                <stop offset="1" stop-color="#6366f1"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">TaskFlow</span>
+        </a>
+        <p class="footer-tagline">Bringing structure, clarity, and speed to teams of all sizes.</p>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-links-col">
+          <span class="col-title">Product</span>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#calculator">ROI Calculator</a></li>
+            <li><a href="#pricing">Pricing Plans</a></li>
+            <li><a href="#blog">What's New</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <span class="col-title">Resources</span>
+          <ul>
+            <li><a href="#">Support Hub</a></li>
+            <li><a href="#">API docs</a></li>
+            <li><a href="#">Security audits</a></li>
+            <li><a href="#">Developer Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <span class="col-title">Legal</span>
+          <ul>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">GDPR & DPA</a></li>
+            <li><a href="#">Subprocessor list</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-sub">
+      <p class="copyright">&copy; 2026 TaskFlow Inc. All rights reserved. Designed for assessment guidelines.</p>
+      <a href="#main-content" class="back-to-top" aria-label="Scroll back to top of page">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript App Logic -->
+  <script src="js/app.js"></script>
+</body>
+</html>
